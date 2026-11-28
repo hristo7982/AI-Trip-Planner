@@ -1,0 +1,35 @@
+{
+  
+  "trip_type": "local",
+  "origin": {
+    "name": "София",
+    "latitude": 42.6977,
+    "longitude": 23.3219
+  },
+  "destination": {
+    "name": "Пловдив",
+    "latitude": 42.6407,
+    "longitude": 24.3597
+  },
+  "destination": {
+    "name": "Копривщица",
+    "latitude": 42.6407,
+    "longitude": 24.3597
+  },
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-13",
+  "travelers": 2,
+  "transport": "car",
+  "budget": {
+    "amount": 300,
+    "currency": "BGN"
+  },
+  "interests": [
+    "nature",
+    "history",
+    "local_food"
+  ],
+  "pace": "relaxed",
+  "accommodation": true,
+  "special_requests": "Искам красиви гледки и интересни места по маршрута."
+}

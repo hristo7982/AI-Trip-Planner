@@ -1,0 +1,51 @@
+{
+    "trip_summary": {
+        "title": "Пътуване до Копривщица",
+        "description": "Примерно двудневно пътуване",
+        "total_days": 2,
+        "estimated_total_cost": null,
+        "currency": "BGN"
+    },
+    "route": [
+        {
+            "name": "София",
+            "description": "Начална точка на пътуването",
+            "latitude": 42.6977,
+            "longitude": 23.3219,
+            "estimated_visit_minutes": 0,
+            "estimated_cost": null,
+            "category": "start"
+        },
+        {
+            "name": "Копривщица",
+            "description": "Крайна дестинация",
+            "latitude": 42.6407,
+            "longitude": 24.3597,
+            "estimated_visit_minutes": 120,
+            "estimated_cost": null,
+            "category": "destination"
+        }
+    ],
+    "recommended_places": [],
+    "transport": {
+        "type": "car",
+        "estimated_distance_km": null,
+        "estimated_travel_minutes": null,
+        "estimated_cost": null
+    },
+    "accommodation": [],
+    "restaurants": [],
+    "budget_breakdown": {
+        "transport": null,
+        "accommodation": null,
+        "food": null,
+        "activities": null,
+        "other": null
+    },
+    "audio_stories": [],
+    "warnings": [
+        "Това е тестов маршрут, не реална AI заявка.",
+        "Разстоянията са по права линия, а не по пътната мрежа.",
+        "Препоръчаните места не са проверени дали са по маршрута."
+    ]
+}

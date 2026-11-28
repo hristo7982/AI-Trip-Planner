@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Пазарджик",
+    "latitude": 42.1928,
+    "longitude": 24.3336,
+    "description": "Възможна междинна спирка",
+    "category": "city"
+  },
+  {
+    "name": "Бачковски манастир",
+    "latitude": null,
+    "longitude": null,
+    "description": "Историческа забележителност",
+    "category": "history"
+  }
+]
